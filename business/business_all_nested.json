@@ -72,6 +72,21 @@
       ]
     },
     { "name": "phones", "flatten": false },
+    { "name": "phoneNumberHighScoreMobile" },
+    { "name": "phoneNumberHighScoreLand" },
+    {
+      "name": "phoneNumbers",
+      "flatten": false,
+      "sub_fields": [
+        { "name": "number" },
+        { "name": "carrier" },
+        { "name": "type" },
+        { "name": "tested" },
+        { "name": "reachableStatus" },
+        { "name": "bdscore" },
+        { "name": "lastDateSeen" }
+      ]
+    },
     { "name": "postalCode", "flatten": true },
     { "name": "primaryCategories", "flatten": false },
     { "name": "priceRangeCurrency", "flatten": true },
